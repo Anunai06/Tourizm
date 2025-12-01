@@ -1,0 +1,279 @@
+/* ============================
+   Contact Page Base Layout
+============================ */
+.contact-page {
+  padding-top: 80px;
+  min-height: 100vh;
+  background: #f9fafb;
+  animation: fadeIn 1s ease forwards;
+}
+
+/* ============================
+   Hero Section
+============================ */
+.hero-section {
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+  color: white;
+  text-align: center;
+  padding: 4rem 2rem;
+  animation: slideDown 0.8s ease forwards;
+}
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.hero-section p {
+  font-size: 1.25rem;
+  opacity: 0.9;
+}
+
+/* ============================
+   Container & Layout
+============================ */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+/* ============================
+   Contact Form
+============================ */
+.contact-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  animation: slideInLeft 0.8s ease forwards;
+  transition: transform 0.3s ease;
+}
+.contact-form:hover {
+  transform: translateY(-3px);
+}
+.contact-form h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.form-group {
+  margin-bottom: 1.5rem;
+}
+label {
+  display: block;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  transition: color 0.3s ease;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 10px rgba(37, 99, 235, 0.2);
+  transform: scale(1.02);
+}
+
+/* ============================
+   Error Messages
+============================ */
+.error {
+  color: #dc2626;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+/* ============================
+   Submit Button
+============================ */
+.btn-primary {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.3);
+}
+
+/* ============================
+   Contact Info Section
+============================ */
+.contact-info {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  animation: slideInRight 0.8s ease forwards;
+  margin-bottom: 2rem;
+}
+
+/* ============================
+   FAQ Section
+============================ */
+.faq-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  animation: slideInRight 0.8s ease forwards;
+}
+.faq-item {
+  border-bottom: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.faq-item:hover {
+  transform: scale(1.01);
+}
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  font-weight: 600;
+  color: #1f2937;
+}
+.faq-toggle {
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+.faq-toggle.active {
+  transform: rotate(45deg);
+}
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+.faq-answer.show {
+  max-height: 300px;
+  padding-bottom: 1rem;
+  animation: faqBounce 0.5s ease forwards;
+}
+.faq-answer p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* ============================
+   Popup Notification (Top-Right, Above Navbar)
+============================ */
+.popup {
+  position: fixed;
+  top: 80px; /* moved below navbar height */
+  right: 25px;
+  z-index: 99999; /* higher than navbar */
+  padding: 14px 20px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+  min-width: 260px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  animation: popupSlideIn 0.5s ease, fadeOut 0.5s ease 2.8s forwards;
+  pointer-events: none;
+}
+
+/* Popup Colors */
+.popup.success {
+  background: linear-gradient(135deg, #22c55e, #15803d);
+}
+.popup.error {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+/* Popup Animations */
+@keyframes popupSlideIn {
+  0% {
+    transform: translateX(120%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(120%);
+  }
+}
+
+
+/* ============================
+   Other Animations
+============================ */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes popupBounce {
+  0% { opacity: 0; transform: translateY(-20px) scale(0.8); }
+  50% { opacity: 1; transform: translateY(10px) scale(1.05); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes faqBounce {
+  0% { transform: scaleY(0.8); opacity: 0; }
+  100% { transform: scaleY(1); opacity: 1; }
+}
+
+/* ============================
+   Responsive Design
+============================ */
+@media (max-width: 768px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+}

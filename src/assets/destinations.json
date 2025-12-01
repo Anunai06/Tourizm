@@ -1,0 +1,299 @@
+[
+  {
+    "state": "Tamil Nadu",
+    "name": "Velankanni Church",
+    "description": "Famous Roman Catholic Basilica dedicated to Our Lady of Good Health.",
+    "price": "₹2,000",
+    "duration": "2 hours",
+    "image": "assets/images/Velankanni Church.jpeg",
+    "category": "Spiritual"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "name": "Taj Mahal, Agra",
+    "description": "A symbol of love, UNESCO World Heritage Site.",
+    "price": "₹1,000",
+    "duration": "1 day",
+    "image": "assets/images/Taj-Mahal.jpg",
+    "category": "History"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "name": "Varanasi Ghats",
+    "description": "Ancient city on the banks of the Ganges, known for rituals and spirituality.",
+    "price": "₹800",
+    "duration": "1 day",
+    "image": "assets/images/Varanasi_ghats1.webp",
+    "category": "Spiritual"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "name": "Agra Fort",
+    "description": "Historic fortification and UNESCO World Heritage Site.",
+    "price": "₹650",
+    "duration": "3 hours",
+    "image": "assets/images/agra-fort-agra-uttar pradesh-4-attr-hero.jpeg",
+    "category": "History"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "name": "Fatehpur Sikri",
+    "description": "Mughal-era city with impressive architecture.",
+    "price": "₹600",
+    "duration": "2 hours",
+    "image": "assets/images/Fatehpur Sikri.jpeg",
+    "category": "History"
+  },
+  {
+    "state": "Delhi",
+    "name": "Red Fort",
+    "description": "Historic fortification and UNESCO World Heritage Site.",
+    "price": "₹600",
+    "duration": "3 hours",
+    "image": "assets/images/m_activities_delhi_red_fort_l_341_817.jpg.avif",
+    "category": "History"
+  },
+  {
+    "state": "Delhi",
+    "name": "India Gate",
+    "description": "War memorial dedicated to soldiers, iconic landmark in Delhi.",
+    "price": "Free",
+    "duration": "2 hours",
+    "image": "assets/images/india-gate-delhi-4-attr-hero.jpeg",
+    "category": "History"
+  },
+  {
+    "state": "Delhi",
+    "name": "Qutub Minar",
+    "description": "Tallest brick minaret in the world, UNESCO World Heritage Site.",
+    "price": "₹600",
+    "duration": "1 hour",
+    "image": "assets/images/Qutub Minar.jpeg",
+    "category": "History"
+  },
+  {
+    "state": "Delhi",
+    "name": "Humayun's Tomb",
+    "description": "Mughal architecture, UNESCO World Heritage Site.",
+    "price": "₹500",
+    "duration": "1 hour",
+    "image": "assets/images/Humayun's Tomb.webp",
+    "category": "History"
+  },
+  {
+    "state": "Rajasthan",
+    "name": "Amber Fort, Jaipur",
+    "description": "Majestic hilltop fort known for artistic Hindu style elements.",
+    "price": "₹500",
+    "duration": "4 hours",
+    "image": "assets/images/amber-fort-jaipur-rajasthan-1-attr-hero.jpeg",
+    "category": "History"
+  },
+  {
+    "state": "Rajasthan",
+    "name": "Hawa Mahal, Jaipur",
+    "description": "Five-story palace made of red and pink sandstone.",
+    "price": "₹200",
+    "duration": "1 hour",
+    "image": "assets/images/Hawa Mahal, Jaipur.avif",
+    "category": "History"
+  },
+  {
+    "state": "Rajasthan",
+    "name": "Mehrangarh Fort, Jodhpur",
+    "description": "Massive fort with museums and panoramic views.",
+    "price": "₹600",
+    "duration": "3 hours",
+    "image": "assets/images/Jodhpur-1-www_mouthshut_com.jpg",
+    "category": "History"
+  },
+  {
+    "state": "Rajasthan",
+    "name": "Jaisalmer Fort",
+    "description": "Living fort with shops and temples.",
+    "price": "₹500",
+    "duration": "2 hours",
+    "image": "assets/images/jaisalmer-fort-entry-fee-timings-holidays-reviews-header.jpg",
+    "category": "History"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "name": "Khajuraho Temples",
+    "description": "Famous for intricate erotic sculptures and architectural brilliance.",
+    "price": "₹500",
+    "duration": "2 hours",
+    "image": "assets/images/Khajuraho-Temples.jpg.avif",
+    "category": "Spiritual"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "name": "Sanchi Stupa",
+    "description": "Ancient Buddhist complex, famous for its Great Stupa.",
+    "price": "₹300",
+    "duration": "2 hours",
+    "image": "assets/images/The_Sanchi_Stupas.jpg.webp",
+    "category": "Spiritual"
+  },
+  {
+    "state": "Maharashtra",
+    "name": "Gateway of India, Mumbai",
+    "description": "Historic monument built during the 20th century.",
+    "price": "Free",
+    "duration": "1 hour",
+    "image": "assets/images/gateway-of-india-mumbai-maharashtra-1-attr-hero.jpeg",
+    "category": "History"
+  },
+  {
+    "state": "Maharashtra",
+    "name": "Ajanta Caves",
+    "description": "Buddhist rock-cut caves known for their ancient paintings.",
+    "price": "₹500",
+    "duration": "4 hours",
+    "image": "assets/images/Ajanta Caves.jpg",
+    "category": "History"
+  },
+  {
+    "state": "Karnataka",
+    "name": "Bangalore Palace",
+    "description": "Inspired by England's Windsor Castle, showcases Tudor-style architecture.",
+    "price": "₹230",
+    "duration": "2 hours",
+    "image": "assets/images/Bangalore Palace.jpg",
+    "category": "History"
+  },
+  {
+    "state": "Karnataka",
+    "name": "Coorg",
+    "description": "Hill station famous for coffee plantations and scenic landscapes.",
+    "price": "₹1,000",
+    "duration": "2 days",
+    "image": "assets/images/coorg.jpeg",
+    "category": "Greenery"
+  },
+  {
+    "state": "Tamil Nadu",
+    "name": "Meenakshi Temple, Madurai",
+    "description": "Historic Hindu temple dedicated to Meenakshi and Sundareswarar.",
+    "price": "Free",
+    "duration": "2 hours",
+    "image": "assets/images/Madurai-Meenakshi-Temple-History-Timings-How-to-Reach.jpg",
+    "category": "Spiritual"
+  },
+  {
+    "state": "Tamil Nadu",
+    "name": "Ooty",
+    "description": "Popular hill station with botanical gardens and Nilgiri Mountain Railway.",
+    "price": "₹1,200",
+    "duration": "2 days",
+    "image": "assets/images/Ooty.jpg",
+    "category": "Mountains"
+  },
+  {
+    "state": "Kerala",
+    "name": "Backwaters, Alleppey",
+    "description": "Network of canals, rivers, lakes, and inlets.",
+    "price": "₹1,500",
+    "duration": "1 day",
+    "image": "assets/images/alleppey-backwater-cruise.jpg",
+    "category": "Beaches"
+  },
+  {
+    "state": "Kerala",
+    "name": "Munnar",
+    "description": "Hill station known for tea gardens and scenic beauty.",
+    "price": "₹1,200",
+    "duration": "2 days",
+    "image": "assets/images/top-station-munnar-kerala-1-attr-hero.jpeg",
+    "category": "Greenery"
+  },
+  {
+    "state": "Uttarakhand",
+    "name": "Nainital Lake",
+    "description": "Popular hill station known for its scenic lake and boating.",
+    "price": "₹200",
+    "duration": "2 hours",
+    "image": "assets/images/Nainital-Lake.jpg",
+    "category": "Mountains"
+  },
+  {
+    "state": "Uttarakhand",
+    "name": "Rishikesh",
+    "description": "Known as 'Yoga Capital of the World', famous for spiritual retreats.",
+    "price": "₹800",
+    "duration": "2 days",
+    "image": "assets/images/Rishikesh.jpeg",
+    "category": "Spiritual"
+  },
+  {
+    "state": "Himachal Pradesh",
+    "name": "Solang Valley, Manali",
+    "description": "Adventure sports like paragliding and skiing.",
+    "price": "₹1,000",
+    "duration": "1 day",
+    "image": "assets/images/solang avlley.jpg.webp",
+    "category": "Mountains"
+  },
+  {
+    "state": "Himachal Pradesh",
+    "name": "Spiti Valley",
+    "description": "Cold desert mountain valley, monasteries, and scenic beauty.",
+    "price": "₹1,500",
+    "duration": "3 days",
+    "image": "assets/images/spiti.jpeg",
+    "category": "Mountains"
+  },
+  {
+    "state": "Goa",
+    "name": "Baga Beach",
+    "description": "Popular beach known for nightlife and water sports.",
+    "price": "Free",
+    "duration": "4 hours",
+    "image": "assets/images/baga-beach-goa-goa-baga-beach-3-attr-hero.jpeg",
+    "category": "Beaches"
+  },
+  {
+    "state": "Goa",
+    "name": "Anjuna Beach",
+    "description": "Beach famous for trance parties and flea market.",
+    "price": "Free",
+    "duration": "4 hours",
+    "image": "assets/images/anjuna-beach-goa-goa-anjuna-beach--goa-1-attr-hero.jpeg",
+    "category": "Beaches"
+  },
+  {
+    "state": "West Bengal",
+    "name": "Darjeeling",
+    "description": "Tea gardens and Darjeeling Himalayan Railway.",
+    "price": "₹1,000",
+    "duration": "2 days",
+    "image": "assets/images/Darjeeling.jpeg",
+    "category": "Mountains"
+  },
+  {
+    "state": "West Bengal",
+    "name": "Sundarbans",
+    "description": "Largest tidal mangrove forest in the world.",
+    "price": "₹1,000",
+    "duration": "1 day",
+    "image": "assets/images/sundarbans-bangladesh_16x9.jpg.avif",
+    "category": "Wildlife"
+  },
+  {
+    "state": "Gujarat",
+    "name": "Rann of Kutch",
+    "description": "Vast salt marsh, famous for Rann Utsav festival.",
+    "price": "₹2,000",
+    "duration": "1 day",
+    "image": "assets/images/Rann of Kutch.jpg",
+    "category": "Greenery"
+  },
+  {
+    "state": "Gujarat",
+    "name": "Gir National Park",
+    "description": "Home to Asiatic lions and rich wildlife.",
+    "price": "₹1,200",
+    "duration": "1 day",
+    "image": "assets/images/ir National Park.jpeg",
+    "category": "Wildlife"
+  }
+]

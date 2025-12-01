@@ -1,0 +1,154 @@
+<div class="booking-page">
+
+  <!-- =========================
+       Toast Popup (Top-Right)
+  ========================= -->
+  <div class="popup" [ngClass]="popupType" *ngIf="showPopup">
+    {{ popupMessage }}
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero-section">
+    <h1>Book Your Dream Tour</h1>
+    <p>Plan your perfect getaway with our easy booking system.</p>
+  </div>
+
+  <div class="container">
+    <div class="booking-form-container">
+
+      <!-- Booking Form -->
+      <form class="booking-form" #bookingForm="ngForm" (ngSubmit)="onSubmit(bookingForm)" novalidate>
+        <!-- Trip Details -->
+        <div class="form-section">
+          <h3>Trip Details</h3>
+
+          <!-- Destination -->
+          <div class="form-group">
+            <label for="destination">Destination</label>
+            <select id="destination" [(ngModel)]="booking.destination" name="destination" required #destination="ngModel">
+              <option value="">Select a destination</option>
+              <option *ngFor="let key of destinationKeys" [value]="key">{{ destinations[key] }}</option>
+            </select>
+            <div class="error" *ngIf="destination.invalid && destination.touched">
+              Please select a destination.
+            </div>
+          </div>
+
+          <!-- Check-in & Check-out -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="checkin">Check-in Date</label>
+              <input type="date" id="checkin" [(ngModel)]="booking.checkinDate" name="checkinDate" required #checkinDate="ngModel">
+              <div class="error" *ngIf="checkinDate.invalid && checkinDate.touched">
+                Check-in date is required.
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="checkout">Check-out Date</label>
+              <input type="date" id="checkout" [(ngModel)]="booking.checkoutDate" name="checkoutDate" required #checkoutDate="ngModel">
+              <div class="error" *ngIf="checkoutDate.invalid && checkoutDate.touched">
+                Check-out date is required.
+              </div>
+            </div>
+          </div>
+
+          <!-- Adults & Children -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="adults">Adults</label>
+              <select id="adults" [(ngModel)]="booking.adults" name="adults" required #adults="ngModel">
+                <option value="1">1 Adult</option>
+                <option value="2">2 Adults</option>
+                <option value="3">3 Adults</option>
+                <option value="4">4 Adults</option>
+              </select>
+              <div class="error" *ngIf="adults.invalid && adults.touched">
+                Please select number of adults.
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="children">Children</label>
+              <select id="children" [(ngModel)]="booking.children" name="children">
+                <option value="0">0 Children</option>
+                <option value="1">1 Child</option>
+                <option value="2">2 Children</option>
+                <option value="3">3 Children</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Personal Info -->
+        <div class="form-section">
+          <h3>Personal Information</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" [(ngModel)]="booking.firstName" name="firstName" required minlength="2" #firstName="ngModel">
+              <div class="error" *ngIf="firstName.invalid && firstName.touched">
+                First name is required (min 2 characters).
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" [(ngModel)]="booking.lastName" name="lastName" required minlength="2" #lastName="ngModel">
+              <div class="error" *ngIf="lastName.invalid && lastName.touched">
+                Last name is required (min 2 characters).
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" [(ngModel)]="booking.email" name="email" required email #email="ngModel">
+            <div class="error" *ngIf="email.invalid && email.touched">
+              Please enter a valid email address.
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" [(ngModel)]="booking.phone" name="phone" required pattern="[0-9]{10}" #phone="ngModel">
+            <div class="error" *ngIf="phone.invalid && phone.touched">
+              Enter a valid 10-digit phone number.
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="specialRequests">Special Requests</label>
+            <textarea id="specialRequests" [(ngModel)]="booking.specialRequests" name="specialRequests" rows="4" placeholder="Any special requirements or requests..."></textarea>
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Book Now</button>
+        </div>
+      </form>
+
+      <!-- Booking Summary -->
+      <div class="booking-summary">
+        <h3>Booking Summary</h3>
+        <div class="summary-item">
+          <span>Destination:</span>
+          <span>{{ getDestinationName() }}</span>
+        </div>
+        <div class="summary-item" *ngIf="booking.checkinDate && booking.checkoutDate">
+          <span>Duration:</span>
+          <span>{{ calculateDuration() }} nights</span>
+        </div>
+        <div class="summary-item">
+          <span>Travelers:</span>
+          <span>{{ booking.adults }} Adults, {{ booking.children }} Children</span>
+        </div>
+        <div class="summary-item total">
+          <span>Estimated Total:</span>
+          <span>{{ calculateTotal() }}</span>
+        </div>
+        <p class="summary-note">
+          Final price will be confirmed after booking review.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

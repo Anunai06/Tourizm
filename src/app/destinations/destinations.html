@@ -1,0 +1,59 @@
+<div class="destinations-page">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <h1>Popular Destinations</h1>
+    <p>Explore our curated list of destinations for your next adventure.</p>
+  </section>
+
+  <!-- Filter Section -->
+  <div class="filter-bar container">
+    <!-- Search by Name -->
+    <input
+      type="text"
+      placeholder="Search destinations..."
+      [(ngModel)]="searchText"
+      (input)="filterDestinations()"
+      class="search-input"
+    />
+
+    <!-- Filter by State -->
+    <select [(ngModel)]="selectedState" (change)="filterDestinations()" class="state-select">
+      <option value="">All States</option>
+      <option *ngFor="let state of states" [value]="state">{{ state }}</option>
+    </select>
+
+    <!-- Filter by Category -->
+    <select [(ngModel)]="selectedCategory" (change)="filterDestinations()" class="category-select">
+      <option value="">All Categories</option>
+      <option *ngFor="let category of categories" [value]="category">{{ category }}</option>
+    </select>
+
+    <!-- Reset Button -->
+    <button class="btn-reset" (click)="resetFilters()">Reset</button>
+  </div>
+
+  <!-- Destinations Grid -->
+  <div class="container">
+    <div class="destinations-grid">
+      <div *ngFor="let d of filteredDestinations" class="destination-card">
+        <img [src]="d.image" [alt]="d.name" class="destination-img" />
+        <div class="card-content">
+          <h3>{{ d.name }}</h3>
+          <p>{{ d.description }}</p>
+          <div class="card-details">
+            <span class="price">{{ d.price }}</span>
+            <span class="duration">{{ d.duration }}</span>
+          </div>
+          <!-- Book Now with dynamic routerLink -->
+          <button class="btn-primary" [routerLink]="['/booking', d.name]">Book Now</button>
+        </div>
+      </div>
+
+      <!-- No results -->
+      <div *ngIf="filteredDestinations.length === 0" class="no-results">
+        No destinations found.
+      </div>
+    </div>
+  </div>
+</div>
+

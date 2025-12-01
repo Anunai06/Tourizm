@@ -1,0 +1,22 @@
+<nav class="header" [class.scrolled]="isScrolled">
+  <div class="nav-container">
+    <div class="logo">
+      <a routerLink="/home">
+        <h2>Tourizio</h2>
+      </a>
+    </div>
+
+    <div class="nav-menu" [class.active]="isMenuOpen">
+      <a routerLink="/home" class="nav-link" routerLinkActive="active" (click)="closeMenu()">Home</a>
+      <a routerLink="/destinations" class="nav-link" routerLinkActive="active" (click)="closeMenu()">Destinations</a>
+      <a routerLink="/booking" class="nav-link" routerLinkActive="active" (click)="closeMenu()">Booking</a>
+      <a routerLink="/contact" class="nav-link" routerLinkActive="active" (click)="closeMenu()">Contact</a>
+    </div>
+
+    <div class="hamburger" [class.active]="isMenuOpen" (click)="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
